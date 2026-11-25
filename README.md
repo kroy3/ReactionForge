@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chemrxiv.org/engage/chemrxiv/article-details/XXXXXXXXX"><img src="https://img.shields.io/badge/ChemRxiv-Preprint-orange" alt="ChemRxiv"></a>
+  <a href="https://doi.org/10.1504/IJCAST.2026.10079754"><img src="https://img.shields.io/badge/DOI-10.1504%2FIJCAST.2026.10079754-blue" alt="DOI"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License"></a>
   <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.0+-ee4c2c?logo=pytorch&logoColor=white" alt="PyTorch"></a>
 </p>
@@ -236,15 +236,17 @@ Full documentation is available at **[reactionforge.readthedocs.io](https://reac
 
 ## 🤝 Citation
 
-If you use ReactionForge in your research, please cite our paper:
+If you use ReactionForge in your research, please cite the paper:
 
 ```bibtex
-@article{roy2025reactionforge,
-  title={ReactionForge: Temporal Graph Networks Surpass State-of-the-Art in Suzuki-Miyaura Yield Prediction},
+@article{roy2026reactionforge,
+  title={ReactionForge: A Temporal Graph Network for Suzuki-Miyaura Cross-Coupling Yield Prediction},
   author={Roy, Kushal Raj},
-  journal={ChemRxiv},
-  year={2025},
-  doi={10.XXXX/chemrxiv.XXXXXXX}
+  journal={International Journal of Complexity in Applied Science and Technology},
+  publisher={Inderscience},
+  year={2026},
+  note={Forthcoming},
+  doi={10.1504/IJCAST.2026.10079754}
 }
 ```
 
