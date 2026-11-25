@@ -44,6 +44,8 @@ Measured on the 5,760-reaction high-throughput Suzuki-Miyaura dataset of Perera 
 
 Reproduce it with the commands in [Reproducing the Benchmark](#-reproducing-the-benchmark).
 
+> **How this relates to the published paper.** The [IJCAST paper](https://doi.org/10.1504/IJCAST.2026.10079754) reports R² = 0.968. That result comes from a different 5,760-reaction dataset covering five metal catalysts (Pd, Ni, Ru, Fe, Cu), not from the palladium-only Perera et al. benchmark above. That dataset, the training scripts and the weights behind it aren't in this repository, so the 0.968 figure can't be reproduced from this code. The two numbers come from different data and shouldn't be compared directly. The table above is what this code produces on public data.
+
 ---
 
 ## 🚀 Quick Start

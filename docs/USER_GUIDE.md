@@ -76,7 +76,7 @@ The README describes a full pipeline: command-line training, evaluation, batch p
 | Notebooks (`notebooks/`) | ⚠️ Skeletons | Imports and headings only |
 | Unit tests (`tests/`) | ✅ All pass | Also run automatically on GitHub for every pull request. See [§11](#11-running-the-test-suite). |
 
-**About the published numbers.** The performance table in the README (R² = 0.968, RMSE = 5.12 %, and so on) can't be reproduced from this repository alone. The benchmark dataset, training scripts, and weights behind those numbers aren't included. Treat them as claims from the accompanying paper, not as something this code demonstrates.
+**About the published numbers.** The [published paper](https://doi.org/10.1504/IJCAST.2026.10079754) reports R² = 0.968 on a five-catalyst (Pd, Ni, Ru, Fe, Cu) dataset of 5,760 reactions. That dataset, its training scripts and its weights aren't included here, so the figure can't be reproduced from this repository. Treat it as a claim from the paper, not as something this code demonstrates. The README benchmark (R² = 0.835 on the palladium-only Perera et al. dataset) is what this code produces, and you can rerun it yourself.
 
 The rest of this guide documents the path that **does** work, and points out each limitation where it matters.
 
