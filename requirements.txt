@@ -2,7 +2,7 @@
 # Python 3.10+
 
 # Core Dependencies
-torch>=2.0.1
+torch>=2.0.1,<2.16  # PyTorch Geometric 2.8.1 fails to import with 2.16
 torch-geometric>=2.4.0
 torch-scatter>=2.1.2
 torch-sparse>=0.6.18

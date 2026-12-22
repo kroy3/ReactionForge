@@ -54,7 +54,7 @@ Reproduce it with the commands in [Reproducing the Benchmark](#-reproducing-the-
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/ReactionForge.git
+git clone https://github.com/kroy3/ReactionForge.git
 cd ReactionForge
 
 # Create conda environment
@@ -180,7 +180,7 @@ python scripts/train.py \
 
 The best model is saved to `<output_dir>/best_model.pt`. All settings are command-line options: run `python scripts/train.py --help`, or see the [User Guide](docs/USER_GUIDE.md#71-train-from-the-command-line). The CSV columns the model reads, including ligand, base and solvent, are listed in the [data format section](docs/USER_GUIDE.md#61-file-format).
 
-The YAML files in `configs/` are not read by any code yet, and `scripts/hyperopt.py` is a placeholder that does not train models.
+The YAML files in `configs/` are not read by any code yet, and `scripts/hyperopt.py` is a placeholder that exits with an error.
 
 ---
 
@@ -251,6 +251,12 @@ If you use ReactionForge in your research, please cite the paper:
   doi={10.1504/IJCAST.2026.10079754}
 }
 ```
+
+Earlier preprint and related work:
+
+- Roy, K.R., Das, S., and Gunaratne, P.H. (2025). "ReactionForge: Temporal Graph Networks with Cross-Attention and Evidential Learning Surpass State-of-the-Art in Suzuki-Miyaura Yield Prediction", ChemRxiv.
+- Roy, K.R. (2025). "Cross-Geometry Pretraining for Equivariant Neural Networks", ChemRxiv. [doi:10.26434/chemrxiv-2025-pk8gk](https://doi.org/10.26434/chemrxiv-2025-pk8gk)
+- Roy, K.R. (2025). "Machine Learning-Guided Catalyst Selection Reveals Nickel's Advantages Over Palladium", ChemRxiv. [doi:10.26434/chemrxiv-2025-9tpkv](https://doi.org/10.26434/chemrxiv-2025-9tpkv)
 
 ---
 
