@@ -121,7 +121,7 @@ cd ReactionForge
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 
-pip install torch torch-geometric rdkit pandas numpy scikit-learn tqdm matplotlib seaborn pytest
+pip install "torch<2.16" torch-geometric rdkit pandas numpy scikit-learn tqdm matplotlib seaborn pytest
 ```
 
 This is the minimal set needed to run the model, data pipeline, and tests. `requirements.txt` lists many more packages (wandb, mordred, plotly, sphinx, nglview, and others) that the current code doesn't import. Install it in full only if you want them:
