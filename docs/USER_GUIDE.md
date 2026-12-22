@@ -68,7 +68,7 @@ The README describes a full pipeline: command-line training, evaluation, batch p
 | `src/training/trainer.py` (`ReactionForgeTrainer`) | ✅ Works | Used by `scripts/train.py`; also usable from Python ([§7.5](#75-train-from-python)) |
 | `scripts/predict.py` | ✅ Works | Batch prediction from a CSV. See [§7.2](#72-predict-many-reactions-from-the-command-line). |
 | `scripts/evaluate.py` | ✅ Works | Scores a model on labelled data. See [§7.3](#73-evaluate-on-held-out-data). |
-| `scripts/hyperopt.py` | ⚠️ Stub | The objective returns a fixed `0.95` and trains nothing |
+| `scripts/hyperopt.py` | ⚠️ Stub | Not implemented; exits with an error |
 | Pretrained checkpoint (`checkpoints/`) | ❌ Not included | Train your own with `scripts/train.py`. Load it with `src.inference.load_model` ([§7.4](#74-predict-from-python)). |
 | `scripts/run_benchmarks.sh`, `scripts/ablation_study.py` | ❌ Not in the repository | Referenced in the README only |
 | Documentation site | ✅ Builds | This guide plus an API reference, built by Read the Docs from `docs/` ([§11](#11-running-the-test-suite)) |
